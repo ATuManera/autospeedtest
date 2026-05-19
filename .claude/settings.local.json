@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api *)",
+      "Bash(curl -s https://raw.githubusercontent.com/ATuManera/Peru_elecciones2026/main/README.md)"
+    ]
+  }
+}
